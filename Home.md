@@ -4,11 +4,11 @@
 
 <h1>🔃 Entry Index</h1>
 <ul>
-<a href="">✨ Playthrough Guide</a>
+<a href="https://github.com/ixDarkLorD/UltimineAddition/wiki#%EF%B8%8F-playthrough-guide">✨ Playthrough Guide</a>
 <br>
-<a href="">✨ Configure Config</a>
+<a href="https://github.com/ixDarkLorD/UltimineAddition/wiki#%EF%B8%8F-configure-config">✨ Configure Config</a>
 <br>
-<a href="">✨ Custom Challenges</a>
+<a href="https://github.com/ixDarkLorD/UltimineAddition/wiki#%EF%B8%8F-custom-challenges">✨ Custom Challenges</a>
 <br>
 <a href="">⚙️ Custom Card Type [Comming Soon]</a>
 </ul>
