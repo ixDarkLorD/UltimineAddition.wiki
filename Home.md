@@ -64,12 +64,13 @@ Every one of these items has its purpose and uses.
 
 <h3>📜 Step 3</h3>
 <ul>
-<li>You can select one of the inserted cards by hovering on top and Right-click it.
+<li>You can select one of the inserted cards by hovering on top and Right-clicking it.
 <li>Challenges will appear on the screen for you to accomplish them.
 <br>
 <img src="https://i.imgur.com/dtwNePo.png" style="width:400px;height:400px;">
 <br>
 <li>Complete all of them to go to the next tier.
+<li><strong>Note: If the block you are trying to break is placed by a Player or Block Placer, It will not count!</strong>
 <li>After moving to the next tier, you will get points on the card that recently tiered up.
 <li><strong>❕ Optional way to get Ultimine Ability temporarily</strong>
 <ul>
@@ -79,7 +80,7 @@ Every one of these items has its purpose and uses.
 <br>
 <img src="https://i.imgur.com/rjnvFhC.png" style="width:300px;height:300px;"> <img src="https://i.imgur.com/3fCEhGW.png" style="width:300px;height:300px;">
 <br>
-<li>To get the Miner Certificate, you need to have all the different types of Mining Skill Cards and put them with paper in the crafting table.
+<li>To get the Miner Certificate, you need to have all the different types of Mining Skill Cards and put them with paper on the crafting table.
 <li>Interact with the Miner Certificate to get the Ultimine Ability permanently.
 </ul>
 
