@@ -93,8 +93,37 @@ There are two types of config implemented in the mod.
 <li><a href="">"config/ultimine_addition/client-config.toml"</a> <i>(Where all the visuals and rendering related things can be found to adjust.)</i></li>
 <li><a href="">"config/ultimine_addition/common-config.toml"</a> <i>(Where all data for server and client can be found to adjust.)</i></li>
 </ul>
-
 <hr>
+
+<h1>▶️ Custom Mining Skill Card</h1>
+<ul>
+<li> To create a new Mining Skill Card, First, You need to go to the game config folder, and then open the custom_cards folder. (<strong>"config/ultimine_addition/custom_cards"</strong>)
+<li> Create a JSON file with the desired name for the Custom Card. for example ("hammer.json")
+<br>
+<img src="https://i.imgur.com/OwD1zH9.png" style="width:300px;height:100px;">
+<img src="https://i.imgur.com/gxtLkQe.png" style="width:400px;height:200px;">
+<br>
+<li> Inside the "hammer.json" file, You have to put in a few keys and values for this to work.
+<strong>⚙️ This is an example:</strong>
+<pre><code>{
+  "active": true,
+  "card_id": "hammer",
+  "required_tools": [
+    "examplemod:hammer",
+    "#forge:hammer"
+  ],
+  "potion_color": [255, 192, 203]
+}</code></pre>
+| "active": It Enabled/Disabled the Custom Card.
+| "card_id": The name of the Custom Card. It needs to be unique and in lowercase.
+| "required_tools": Here, you can input whatever tool you like to lock from using the Ultimine ability. It accepts Item IDs or Item Tags.
+| "potion_color" (Optional): The color of the Custom Card Potion. By default: White.
+| "default_display_item" (Optional - Still WIP): It will show when the card isn't crafted. By default: Barrier Block Icon.
+<br>
+<li> Now, The Custom Card will be registered in the game!
+</ul>
+<hr>
+
 <h1>▶️ Custom Challenges</h1>
 <ul>
 <h2>⚙️ Comming Soon!</h2>
