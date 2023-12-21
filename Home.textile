@@ -8,9 +8,9 @@
 <br>
 <a href="https://github.com/ixDarkLorD/UltimineAddition/wiki#%EF%B8%8F-configure-config">✨ Configure Config</a>
 <br>
-<a href="https://github.com/ixDarkLorD/UltimineAddition/wiki#%EF%B8%8F-custom-challenges">✨ Custom Challenges</a>
+<a href="https://github.com/ixDarkLorD/UltimineAddition/wiki/Home/_edit#%EF%B8%8F-custom-mining-skill-card">⚙️ Custom Card</a>
+<a href="https://github.com/ixDarkLorD/UltimineAddition/wiki#%EF%B8%8F-custom-challenges">⚙️ Custom Challenges</a>
 <br>
-<a href="">⚙️ Custom Card Type [Comming Soon]</a>
 </ul>
 <hr>
 
