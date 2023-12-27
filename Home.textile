@@ -29,7 +29,7 @@ Every one of these items has its purpose and uses.
 <h3>📜 Step 1</h3>
 <ul>
 <li>You need first to search for a villager who has a profession of toolsmith.
-<li>You must trade with that villager until it reaches Level 5 (Master).
+<li>You must trade with that villager until it reaches Level 2 (Apprentice).
 <li>When you have reached that level, The villager will have a new offer for an empty Mining Skill Card.
 <br>
 <img src="https://i.imgur.com/kLtOEtN.png" style="width:400px;height:200px;">
