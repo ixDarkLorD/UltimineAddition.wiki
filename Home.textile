@@ -24,7 +24,7 @@ Every one of these items has its purpose and uses.
 <img src="https://i.imgur.com/SqOT0DG.png" style="width:350px;height:200px;">
 </p>
 <p>
-<i>In order to progress through the ultimine ability unlock process, Here are the steps:</i>
+<i> To progress through the ultimine ability unlock process, Here are the steps:</i>
 </p>
 <h3>📜 Step 1</h3>
 <ul>
@@ -98,7 +98,7 @@ There are two types of config implemented in the mod.
 
 <h1>▶️ Custom Mining Skill Card</h1>
 <ul>
-<li> To create a new Mining Skill Card, First, You need to go to the game config folder, and then open the custom_cards folder. (<strong>"config/ultimine_addition/custom_cards"</strong>)
+<li> To create a new Mining Skill Card, First. You must go to the game config folder and open the "ultimine_addition" folder and then the "custom_cards" folder. (<strong>"config/ultimine_addition/custom_cards"</strong>)
 <li> Create a JSON file with the desired name for the Custom Card. for example ("hammer.json")
 <br>
 <img src="https://i.imgur.com/OwD1zH9.png" style="width:300px;height:100px;">
@@ -119,9 +119,10 @@ There are two types of config implemented in the mod.
 | "card_id": The name of the Custom Card. It needs to be unique and in lowercase.
 | "required_tools": Here, you can input whatever tool you like to lock from using the Ultimine ability. It accepts Item IDs or Item Tags.
 | "potion_color" (Optional): The color of the Custom Card Potion. By default: White.
-| "default_display_item" (Optional - Still WIP): It will show when the card isn't crafted. By default: Barrier Block Icon.
+| "default_display_item" (Optional - Still WIP): Will show when the card isn't crafted. By default: Barrier Block Icon.
 <br>
-<li> Now, The Custom Card will be registered in the game!
+<li> Now. The Custom Card will be registered in the game!
+<li> NOTE: If you are playing on the Server. Make sure the custom card file exists on both sides.
 </ul>
 <hr>
 
