@@ -59,7 +59,7 @@ Every one of these items has its purpose and uses.
 </ul>
 <li>There are four different Mining Skill Card types: Pickaxe, Axe, Shovel, and Hoe.
 <li>You can craft one of these types by putting the empty card with one of the mentioned tools.
-<li>The Pen must be filled before using it. You can fill it with any dye.
+<li>The pen must be filled before using it. You can fill it with any dye via the crafting table.
 <li>After getting all the required items, insert them into the Skills Record.
 </ul>
 
